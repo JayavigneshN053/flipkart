@@ -809,3 +809,60 @@ body {
         margin: 0;
     }
 }
+
+nav{
+position: sticky;
+top: 0;
+z-index: 1000;
+background-color: white;
+}
+
+main>.first{
+   position: sticky;
+top: 120px;
+z-index: 999;
+background-color: white;
+}
+
+main>.first.hide-images .img {
+    visibility: hidden;
+}
+
+main>.seventh {
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+main>.seventh>.container {
+    width: max-content;
+}
+
+main>.seventh>.container>.box {
+    flex-shrink: 0;
+}
+
+<script>
+
+const first = document.querySelector(".first");
+
+window.addEventListener("scroll", function() {
+
+    if (window.scrollY > 100) {
+        first.classList.add("hide-images");
+    }
+    else {
+        first.classList.remove("hide-images");
+    }
+
+});
+
+</script>
+
+
+
+
+
+
+
+
+
