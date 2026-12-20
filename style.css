@@ -474,3 +474,76 @@ main > .eighth > .box > .content > .offer > p {
     font-size: 12px;
     color: blue;
 }
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown > a {
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: white;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.login-content {
+    width: 350px;
+}
+
+.login-content .signup {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.login-content .signup a {
+    color: #2874f0;
+    font-weight: bold;
+}
+
+.login-content > a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.more-content {
+    width: 300px;
+}
+
+.more-content h4 {
+    padding: 10px 20px;
+}
+
+.more-content > a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.dropdown-content > a:hover {
+    background-color: #f1f3f6;
+}
