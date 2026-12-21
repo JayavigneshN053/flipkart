@@ -547,3 +547,311 @@ main > .eighth > .box > .content > .offer > p {
 .dropdown-content > a:hover {
     background-color: #f1f3f6;
 }
+
+@media (max-width: 1024px) {
+
+    /* NAVBAR */
+    nav {
+        width: 95%;
+        height: auto;
+        min-height: 120px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    /* CATEGORY SECTION */
+    main > .first {
+        overflow-x: auto;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    main > .first > .box {
+        flex: 0 0 80px;
+    }
+
+    /* SECOND - CAROUSEL */
+    .second {
+        width: 100%;
+    }
+
+    /* THIRD SECTION */
+    .third {
+        width: 100%;
+        gap: 10px;
+    }
+
+    /* FOURTH SECTION */
+    .fourth {
+        width: 100%;
+    }
+
+    .fourth > .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    /* FIFTH SECTION */
+    main > .fifth {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    main > .fifth > div {
+        width: 30%;
+        height: 400px;
+    }
+
+    /* SIXTH SECTION */
+    main > .sixth {
+        height: auto;
+        grid-template-columns: repeat(3, 200px);
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* SEVENTH SECTION */
+    main > .seventh {
+        width: 100%;
+    }
+
+    /* EIGHTH SECTION */
+    main > .eighth {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    main > .eighth > .box {
+        width: 100%;
+        margin: 0;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+
+    /* GLOBAL */
+    body {
+        width: 100%;
+        margin: 0;
+    }
+
+    main {
+        width: 100%;
+        padding: 0 8px;
+    }
+
+    /* NAVBAR */
+    nav {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    nav > .upper {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 0;
+    }
+
+    nav > .upper > .left {
+        gap: 10px;
+    }
+
+    nav > .upper > .left > div > a > img {
+        width: 65px;
+        height: 30px;
+    }
+
+    nav > .upper > .right {
+        margin-left: auto;
+    }
+
+    nav > .lower {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav > .lower > input {
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+
+    nav > .lower > .button {
+        padding: 8px;
+    }
+
+    /* DROPDOWNS */
+    .dropdown-content {
+        max-width: 90vw;
+    }
+
+    /* CATEGORY SECTION */
+    main > .first {
+        width: 100%;
+        overflow-x: auto;
+        justify-content: flex-start;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    main > .first > .box {
+        flex: 0 0 70px;
+        margin: 0;
+    }
+
+    main > .first > .box > a > .img {
+        width: 50px;
+        height: 50px;
+    }
+
+    /* SECOND - CAROUSEL */
+    .second {
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    .second > .container > .box {
+        width: 300px;
+        flex: 0 0 300px;
+    }
+
+    .second > .container > .box > img {
+        width: 300px;
+        height: 200px;
+    }
+
+    /* THIRD SECTION */
+    .third {
+        width: 100%;
+        margin: 10px 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .third > div {
+        width: 100%;
+    }
+
+    .third > div > .img {
+        height: 180px;
+    }
+
+    /* FOURTH SECTION */
+    .fourth {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .fourth > .container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .fourth > .container > div {
+        width: 100%;
+    }
+
+    .fourth > .container > div > .img {
+        height: 150px;
+    }
+
+    .fourth > .container > div > .content {
+        width: 100%;
+    }
+
+    /* FIFTH SECTION */
+    main > .fifth {
+        width: 100%;
+        height: auto;
+        margin: 15px 0;
+        padding: 10px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    main > .fifth > div {
+        width: 100%;
+        height: 350px;
+    }
+
+    main > .fifth > div > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* SIXTH SECTION */
+    main > .sixth {
+        width: 100%;
+        height: auto;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main > .sixth > div {
+        width: 100%;
+        height: 170px;
+        position: static;
+        margin: 0;
+    }
+
+    /* SEVENTH SECTION */
+    main > .seventh {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    main > .seventh > .container {
+        gap: 15px;
+    }
+
+    /* EIGHTH SECTION */
+    main > .eighth {
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    main > .eighth > .box {
+        width: 100%;
+        height: 280px;
+        margin: 0;
+        padding: 8px;
+    }
+
+    main > .eighth > .box > .img {
+        height: 140px;
+    }
+
+    main > .eighth > .box > .img > img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    main > .eighth > .box > .content {
+        margin-top: 8px;
+        padding: 3px;
+    }
+
+    main > .eighth > .box > .content > .title > p {
+        font-size: 12px;
+    }
+
+    main > .eighth > .box > .content > .value > p {
+        font-size: 12px;
+    }
+}
