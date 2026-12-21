@@ -548,20 +548,58 @@ main > .eighth > .box > .content > .offer > p {
     background-color: #f1f3f6;
 }
 
-@media (max-width: 1024px) {
 
-    /* NAVBAR */
+/* CATEGORY LINKS AND ACTIVE CATEGORY */
+main > .first > .box > a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #212121;
+    padding: 5px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+}
+
+main > .first > .box > a.active {
+    border-color: #2874f0;
+    background-color: #f0f5ff;
+}
+
+/* CAROUSEL DOT INDICATORS */
+.second > .dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+}
+
+.second > .dots > .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 10px;
+    background-color: #c7c7c7;
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.second > .dots > .dot.active {
+    width: 18px;
+    background-color: #212121;
+}
+
+
+@media screen and (max-width: 1024px) {
+
     nav {
         width: 95%;
-        height: auto;
-        min-height: 120px;
     }
 
     main {
         width: 95%;
     }
 
-    /* CATEGORY SECTION */
+    /* First - Categories */
     main > .first {
         overflow-x: auto;
         justify-content: flex-start;
@@ -572,33 +610,34 @@ main > .eighth > .box > .content > .offer > p {
         flex: 0 0 80px;
     }
 
-    /* SECOND - CAROUSEL */
+    /* Second - Carousel */
     .second {
         width: 100%;
     }
 
-    /* THIRD SECTION */
+    /* Third */
     .third {
         width: 100%;
         gap: 10px;
     }
 
-    /* FOURTH SECTION */
+    /* Fourth */
     .fourth {
         width: 100%;
     }
 
     .fourth > .container {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 15px;
     }
 
-    /* FIFTH SECTION */
+    /* Fifth */
     main > .fifth {
         width: 100%;
         height: auto;
-        padding: 20px;
+        margin: 15px 0;
+        padding: 15px;
         gap: 15px;
     }
 
@@ -607,22 +646,28 @@ main > .eighth > .box > .content > .offer > p {
         height: 400px;
     }
 
-    /* SIXTH SECTION */
+    /* Sixth */
     main > .sixth {
         height: auto;
-        grid-template-columns: repeat(3, 200px);
+        grid-template-columns: repeat(3, 180px);
         justify-content: center;
         gap: 15px;
     }
 
-    /* SEVENTH SECTION */
+    main > .sixth > div {
+        width: 180px;
+        height: 180px;
+        position: static;
+    }
+
+    /* Seventh */
     main > .seventh {
         width: 100%;
     }
 
-    /* EIGHTH SECTION */
+    /* Eighth */
     main > .eighth {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 15px;
     }
 
@@ -634,35 +679,136 @@ main > .eighth > .box > .content > .offer > p {
 
 
 
-@media (max-width: 600px) {
+@media screen and (max-width: 768px) {
 
-    /* GLOBAL */
-    body {
+    nav {
         width: 100%;
-        margin: 0;
+        padding: 12px;
     }
 
     main {
         width: 100%;
-        padding: 0 8px;
-    }
-
-    /* NAVBAR */
-    nav {
-        width: 100%;
-        height: auto;
-        padding: 10px;
-        gap: 15px;
-    }
-
-    nav > .upper {
-        flex-wrap: wrap;
-        gap: 10px;
-        margin: 0;
+        padding: 0 10px;
     }
 
     nav > .upper > .left {
         gap: 10px;
+    }
+
+    nav > .lower {
+        gap: 10px;
+    }
+
+    nav > .lower > input {
+        min-width: 100px;
+    }
+
+    /* Categories */
+    main > .first {
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    main > .first > .box {
+        flex: 0 0 75px;
+    }
+
+    /* Carousel */
+    .second {
+        width: 100%;
+    }
+
+    /* Third */
+    .third {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .third > div {
+        width: 100%;
+    }
+
+    /* Fourth */
+    .fourth {
+        width: 100%;
+    }
+
+    .fourth > .container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Fifth */
+    main > .fifth {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        height: auto;
+        margin: 15px 0;
+    }
+
+    main > .fifth > div {
+        width: 100%;
+        height: 300px;
+    }
+
+    /* Sixth */
+    main > .sixth {
+        height: auto;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-content: center;
+    }
+
+    main > .sixth > div {
+        width: 100%;
+        height: 180px;
+        position: static;
+    }
+
+    /* Seventh */
+    main > .seventh {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    /* Eighth */
+    main > .eighth {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    main > .eighth > .box {
+        width: 100%;
+        height: 280px;
+        margin: 0;
+    }
+}
+
+
+
+@media screen and (max-width: 480px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    nav {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        gap: 12px;
+    }
+
+    nav > .upper {
+        flex-wrap: wrap;
+        margin: 0;
+        gap: 8px;
+    }
+
+    nav > .upper > .left {
+        gap: 8px;
     }
 
     nav > .upper > .left > div > a > img {
@@ -670,82 +816,78 @@ main > .eighth > .box > .content > .offer > p {
         height: 30px;
     }
 
-    nav > .upper > .right {
-        margin-left: auto;
+    nav > .upper > .right > a {
+        font-size: 11px;
     }
 
     nav > .lower {
+        display: flex;
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 8px;
     }
 
     nav > .lower > input {
         flex: 1 1 100%;
-        min-width: 0;
+        width: 100%;
     }
 
     nav > .lower > .button {
         padding: 8px;
     }
 
-    /* DROPDOWNS */
-    .dropdown-content {
-        max-width: 90vw;
+    main {
+        width: 100%;
+        padding: 0 8px;
     }
 
-    /* CATEGORY SECTION */
+    /* Categories */
     main > .first {
         width: 100%;
         overflow-x: auto;
         justify-content: flex-start;
-        gap: 15px;
+        gap: 12px;
         padding: 10px;
     }
 
     main > .first > .box {
-        flex: 0 0 70px;
-        margin: 0;
+        flex: 0 0 65px;
     }
 
     main > .first > .box > a > .img {
-        width: 50px;
-        height: 50px;
+        width: 45px;
+        height: 45px;
     }
 
-    /* SECOND - CAROUSEL */
+    /* Carousel */
     .second {
         width: 100%;
         margin: 10px auto;
     }
 
     .second > .container > .box {
-        width: 300px;
-        flex: 0 0 300px;
+        width: min(300px, calc(100vw - 24px));
+        flex: 0 0 min(300px, calc(100vw - 24px));
     }
 
     .second > .container > .box > img {
-        width: 300px;
+        width: 100%;
         height: 200px;
     }
 
-    /* THIRD SECTION */
+    /* Third */
     .third {
         width: 100%;
-        margin: 10px 0;
         display: grid;
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 12px;
+        margin: 10px 0;
     }
 
     .third > div {
         width: 100%;
     }
 
-    .third > div > .img {
-        height: 180px;
-    }
-
-    /* FOURTH SECTION */
+    /* Fourth */
     .fourth {
         width: 100%;
         padding: 10px;
@@ -754,7 +896,7 @@ main > .eighth > .box > .content > .offer > p {
     .fourth > .container {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
+        gap: 10px;
     }
 
     .fourth > .container > div {
@@ -762,27 +904,23 @@ main > .eighth > .box > .content > .offer > p {
     }
 
     .fourth > .container > div > .img {
-        height: 150px;
+        height: 140px;
     }
 
-    .fourth > .container > div > .content {
-        width: 100%;
-    }
-
-    /* FIFTH SECTION */
+    /* Fifth */
     main > .fifth {
         width: 100%;
         height: auto;
-        margin: 15px 0;
+        margin: 12px 0;
         padding: 10px;
         display: grid;
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 12px;
     }
 
     main > .fifth > div {
         width: 100%;
-        height: 350px;
+        height: 300px;
     }
 
     main > .fifth > div > img {
@@ -791,49 +929,47 @@ main > .eighth > .box > .content > .offer > p {
         object-fit: cover;
     }
 
-    /* SIXTH SECTION */
+    /* Sixth */
     main > .sixth {
         width: 100%;
         height: auto;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        justify-content: center;
-        gap: 15px;
+        gap: 10px;
     }
 
     main > .sixth > div {
         width: 100%;
-        height: 170px;
+        height: 150px;
         position: static;
-        margin: 0;
     }
 
-    /* SEVENTH SECTION */
+    /* Seventh */
     main > .seventh {
         width: 100%;
         overflow-x: auto;
     }
 
     main > .seventh > .container {
-        gap: 15px;
+        gap: 12px;
     }
 
-    /* EIGHTH SECTION */
+    /* Eighth */
     main > .eighth {
         width: 100%;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-        margin-top: 15px;
+        gap: 8px;
+        margin-top: 12px;
     }
 
     main > .eighth > .box {
         width: 100%;
-        height: 280px;
+        height: 270px;
         margin: 0;
-        padding: 8px;
+        padding: 7px;
     }
 
     main > .eighth > .box > .img {
-        height: 140px;
+        height: 130px;
     }
 
     main > .eighth > .box > .img > img {
@@ -848,10 +984,17 @@ main > .eighth > .box > .content > .offer > p {
     }
 
     main > .eighth > .box > .content > .title > p {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     main > .eighth > .box > .content > .value > p {
-        font-size: 12px;
+        font-size: 11px;
     }
+
+    /* Dropdowns */
+    .dropdown-content {
+        width: 280px;
+        max-width: 90vw;
+    }
+
 }
