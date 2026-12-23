@@ -1558,18 +1558,69 @@ if (sixthContainer && leftButton && rightButton) {
                 <p>Login to access your <br>orders, exclusive offers,<br> rewards and recommendation</p>
                 <img src="./assets/login.png" alt="">
             </div>
+
+
+            
             <div class="right">
-                <div class="container">
+
+                <div class="login-form">
+
                     <h4>Login for Best Experience</h4>
+
                     <p>Enter your phone number to continue</p>
-                    <input type="text" placeholder="Phone Number">
-                    <div class="selection">
-                        <a href="">Use Email-Id</a>
+
+                    <div class="input-group" id="phone-group">
+
+                        <label for="phone">Phone Number</label>
+
+                        <div class="phone-input">
+
+                            <span class="country-code">+91</span>
+
+                           <input
+                                type="tel"
+                                id="phone"
+                                maxlength="10"
+                                inputmode="numeric"
+                                placeholder=""
+                            >
+
+                        </div>
+
                     </div>
-                    <p>By continuing you agreeing the Flipkart terms <br>and conditions</p>
-                    <button id="login">Continue</button>
+
+                    <div class="input-group" id="email-group">
+
+                        <label for="email">Email ID</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder=""
+                        >
+
+                    </div>
+
+                    <div class="selection">
+
+                        <a href="#" id="switch-login">Use Email-ID</a>
+
+                    </div>
+
+
+                    <p class="terms">
+                        By continuing, you agree to Flipkart's
+                        <a href="#">Terms and Conditions</a>.
+                    </p>
+
+                   <button id="login" disabled>Continue</button>
+
                 </div>
+
             </div>
+
+
+
         </div>
     </main>
     
@@ -1658,9 +1709,10 @@ if (sixthContainer && leftButton && rightButton) {
         </div>
     </footer>
 
-
+<script src="./login.js"></script>
 </body>
 </html>
+
 
 
 *{
@@ -1963,154 +2015,472 @@ footer>.container2>.box a{
 
 
 
-@media (max-width: 900px) {
-    nav {
-        justify-content: space-between;
-        padding: 15px 25px;
-        gap: 15px;
+main > .container > .right {
+    flex: 1;
+    min-width: 0;
+    margin: 40px;
+}
+
+.login-form {
+    width: 100%;
+}
+
+.login-form h4 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.login-form > p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+
+
+.input-group {
+    position: relative;
+    width: 100%;
+    height: 70px;
+    border: 2px solid #2874f0;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.input-group label {
+    position: absolute;
+    top: -10px;
+    left: 12px;
+    padding: 0 5px;
+    background-color: white;
+    color: #2874f0;
+    font-size: 13px;
+}
+
+.input-group input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 17px;
+    padding: 10px 14px;
+}
+
+
+/* Phone number input */
+
+.phone-input {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 12px;
+    gap: 5px;
+}
+
+.country-code {
+    font-size: 17px;
+    color: black;
+    white-space: nowrap;
+}
+
+.phone-input input {
+    padding: 0;
+}
+
+
+
+.selection {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 28px;
+}
+
+.selection a {
+    text-decoration: none;
+    color: #2874f0;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+
+
+.login-form > .terms {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.terms a {
+    text-decoration: none;
+    color: #2874f0;
+}
+
+
+.login-form > button {
+    width: 100%;
+    height: 48px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 3px;
+    background-color: #fb641b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+
+#email-group {
+    display: none;
+}
+
+
+
+
+.login-form > button {
+    width: 100%;
+    height: 48px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 3px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+/* Initially disabled */
+
+.login-form > button:disabled {
+    background-color: #d6d6d6;
+    color: white;
+    cursor: not-allowed;
+}
+
+/* Enabled */
+
+.login-form > button:enabled {
+    background-color: #fb641b;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+main > .container > .left img {
+    display: block;
+    width: 200px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+    margin: 90px auto 0;
+}
+
+
+
+
+nav > .flipbox {
+    margin-top: 20px;
+    margin-right: 30px;
+    flex-shrink: 0;
+}
+
+nav > .flipbox a {
+    display: block;
+}
+
+nav > .flipbox img {
+    display: block;
+    width: 100px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 700px) {
+
+    main > .container {
+        width: 95%;
+        height: auto;
+        flex-direction: column;
     }
 
-    /* Reset fixed nav item heights and margins */
-    nav > .flipbox, nav > .search, nav > .login, nav > .more, nav > .cart {
-        margin: 0;
+    main > .container > .left {
+        width: 100%;
+        min-height: 180px;
+        padding: 20px;
+    }
+
+    main > .container > .left h2,
+    main > .container > .left p {
+        margin: 10px 0;
+    }
+
+
+    main > .container > .right {
+        width: auto;
+        margin: 25px 20px;
+    }
+
+    main > .container > .left img {
+        width: 130px;
+        height: auto;
+        margin: 15px auto;
+    }
+
+}
+
+
+
+/* Tablet */
+@media screen and (max-width: 900px) {
+
+    nav {
+        padding: 0 15px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav > .search input {
+        width: 300px;
+    }
+
+    main > .container {
+        width: 90%;
+        max-width: 700px;
+    }
+
+    main > .container > .right {
+        margin: 25px;
+    }
+
+    footer > .container1 {
+        flex-wrap: wrap;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    nav > .flipbox img {
+        width: 85px;
+    }
+
+}
+
+/* Mobile */
+@media screen and (max-width: 700px) {
+
+    header {
+        width: 100%;
+    }
+
+    nav {
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    nav > .flipbox,
+    nav > .search,
+    nav > .login,
+    nav > .more,
+    nav > .cart {
+        margin: 5px;
         height: auto;
     }
 
-    /* Allow search bar to shrink fluidly */
     nav > .search {
-        flex: 1;
-        max-width: 350px;
+        order: 2;
+        width: 100%;
     }
 
     nav > .search input {
         width: 100%;
     }
 
-    .dropdown-content {
-        top: 130%;
-        right: 0;
-    }
-
-    main {
-        padding: 20px;
-    }
-
-    /* Make main login box fluid */
     main > .container {
-        width: 100%;
-        max-width: 700px;
+        width: 95%;
         height: auto;
-        min-height: 450px;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    nav > .flipbox {
+        margin: 5px;
+    }
+
+    nav > .flipbox img {
+        width: 75px;
+    }
+
+    main > .container > .left {
+        width: 100%;
+        min-height: 160px;
     }
 
     main > .container > .right {
-        width: 60%;
-        margin: 0;
-        padding: 30px 25px;
+        width: auto;
+        margin: 25px 20px;
     }
 
-    /* Fix "Use Email-Id" link positioning */
-    main > .container > .right > .container > .selection {
-        text-align: right;
+    .login-form {
+        width: 100%;
     }
 
-    main > .container > .right > .container > .selection a {
-        position: static;
+    .input-group {
+        width: 100%;
     }
 
-    /* Switch footer to Grid so columns wrap cleanly */
     footer > .container1 {
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 25px;
-        padding: 20px 30px;
-    }
-
-    footer > .container1 > .box {
-        margin-top: 10px;
-    }
-}
-
-
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap;
-        padding: 12px 15px;
-        gap: 12px;
-    }
-
-    .flipbox { 
-        order: 1; 
-    }
-    
-    .login, .more, .cart { 
-        order: 2; 
-    }
-
-    /* Push search bar to a full-width second row */
-    nav > .search {
-        order: 3;
-        flex: 1 1 100%;
-        max-width: 100%;
-        margin-top: 5px;
-    }
-
-    nav > .flipbox a, nav > .login a, nav > .more a, nav > .cart a {
-        position: static;
-    }
-
-    .dropdown-content {
-        width: 220px;
-        right: -20px;
-    }
-
-    main {
-        padding: 15px 10px;
-    }
-
-    /* Stack blue panel on top of form */
-    main > .container {
-        flex-direction: column;
-        width: 100%;
-        height: auto;
-    }
-
-    main > .container > .left,
-    main > .container > .right {
-        width: 100%;
-        margin: 0;
-        padding: 25px 20px;
-    }
-
-    main > .container > .left h2,
-    main > .container > .left p {
-        margin-left: 0;
-        margin-top: 10px;
-    }
-
-    main > .container > .left img {
-        display: none;
-    }
-
-    main > .container > .right > .container button {
-        margin-top: 25px;
-    }
-
-    /* 2-column grid for footer links */
-    footer > .container1 {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
         padding: 20px;
     }
 
     footer > .container2 {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 12px;
-        padding-bottom: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
     }
+
 }
+
+/* Small mobile */
+@media screen and (max-width: 380px) {
+
+    nav > .dropdown > a,
+    nav > .cart > a {
+        font-size: 12px;
+    }
+
+    main > .container > .right {
+        margin: 20px 12px;
+    }
+
+    .login-form h4 {
+        font-size: 17px;
+    }
+
+    footer > .container1 {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+/* =====================================
+   LOGIN METHOD SWITCHING
+===================================== */
+
+const phoneGroup = document.getElementById("phone-group");
+const emailGroup = document.getElementById("email-group");
+
+const switchLogin = document.getElementById("switch-login");
+
+const phoneInput = document.getElementById("phone");
+const emailInput = document.getElementById("email");
+
+const loginButton = document.getElementById("login");
+
+let isPhoneLogin = true;
+
+
+/* =====================================
+   PHONE NUMBER VALIDATION
+===================================== */
+
+phoneInput.addEventListener("input", function () {
+
+    // Allow only digits and maximum 10 digits
+    phoneInput.value = phoneInput.value
+        .replace(/\D/g, "")
+        .slice(0, 10);
+
+    validateInput();
+
+});
+
+
+/* =====================================
+   EMAIL VALIDATION
+===================================== */
+
+emailInput.addEventListener("input", function () {
+
+    validateInput();
+
+});
+
+
+/* =====================================
+   VALIDATE ACTIVE INPUT
+===================================== */
+
+function validateInput() {
+
+    if (isPhoneLogin) {
+
+        // Phone must contain exactly 10 digits
+        loginButton.disabled =
+            !/^\d{10}$/.test(phoneInput.value);
+
+    }
+
+    else {
+
+        // Email must contain @gmail.com at the end
+        loginButton.disabled =
+            !emailInput.value.trim().endsWith("@gmail.com");
+
+    }
+
+}
+
+
+/* =====================================
+   SWITCH PHONE AND EMAIL LOGIN
+===================================== */
+
+switchLogin.addEventListener("click", function (event) {
+
+    event.preventDefault();
+
+    if (isPhoneLogin) {
+
+        // Switch to Email
+
+        phoneGroup.style.display = "none";
+        emailGroup.style.display = "block";
+
+        switchLogin.textContent = "Use Phone Number";
+
+        isPhoneLogin = false;
+
+    }
+
+    else {
+
+        // Switch to Phone
+
+        emailGroup.style.display = "none";
+        phoneGroup.style.display = "block";
+
+        switchLogin.textContent = "Use Email-ID";
+
+        isPhoneLogin = true;
+
+    }
+
+    validateInput();
+
+});
 
 
 
