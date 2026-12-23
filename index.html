@@ -1,6 +1,5 @@
                                                                         
                                                                         /* Main Page */
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -134,7 +133,15 @@
             </div>
         </div>
 
+        
+       
+        <div class="sixth-wrapper">
+        
+        <button class="scroll-btn left-btn" aria-label="Previous categories">
+                     &#10094;
+             </button>
         <div class="sixth">
+
             <a href=""> <img src="./assets/61.png" alt=""> <p>Credit...</p> </a>
             <a href=""> <img src="./assets/62.png" alt=""> <p>FlipKart..</p> </a>
             <a href=""> <img src="./assets/63.png" alt=""> <p>PayLater</p> </a>
@@ -150,7 +157,16 @@
             <a href=""> <img src="./assets/6_13.png" alt=""> <p>Pay</p> </a>
             <a href=""> <img src="./assets/6_14.png" alt=""> <p>Vouchers</p> </a>
             <a href=""> <img src="./assets/6_15.png" alt=""> <p>Next Gen</p> </a>
+
         </div>
+
+            <button class="scroll-btn right-btn" aria-label="Next categories">
+                &#10095;
+            </button>
+
+        
+        </div>
+
 
         <div class="seventh">
 
@@ -192,6 +208,8 @@
     <script src="./index.js"></script>
 </body>
 </html>
+
+
 
 *{
     padding: 0;
@@ -357,17 +375,17 @@ main{
     width: 65%;
 }
 
-.first{
+.first {
     border-top: 1px solid grey;
     border-bottom: 1px solid grey;
-    padding-top: 2px;
-    padding-bottom: 2px;
+    padding: 5px 0;
     margin-top: 20px;
-    display: flex;
-    gap: 20px; 
-    width: 100%;
-    justify-content: center;
 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
 
     position: sticky;
     top: 139px;
@@ -375,29 +393,36 @@ main{
     background-color: white;
 }
 
-.first a{
-    width: 65px;
+.first a {
+    flex: 1;
+    min-width: 0;
     height: 80px;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     text-decoration: none;
-    flex-shrink: 0;
     padding: 2px;
 }
 
-.first>a img{
+.first > a img {
     width: 30px;
     height: 40px;
-    transition: height 0.5s ease, opacity 0.5s ease;
+    flex-shrink: 0;
+     transition: height 0.5s ease, opacity 0.5s ease;
 }
 
-.first>a p{
-    text-decoration: none;
+.first > a p {
     color: black;
     font-size: small;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
 }
+
 
 .first.scrolled>a img{
     height: 0;
@@ -417,22 +442,28 @@ main{
     border-top: 1px solid rgb(67, 67, 255);
 }
 
-
-.second{
+.second {
     width: 100%;
     margin-top: 25px;
     overflow: hidden;
 }
 
-.second>.container{
+.second > .container {
     width: 100%;
     display: flex;
     gap: 5px;
 }
 
-.second>.container img{
-    width: 461px;
-    flex-shrink: 0;
+.second > .container > a {
+    flex: 0 0 100%;
+    min-width: 0;
+}
+
+.second > .container img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
 }
 
 .second>.dots{
@@ -486,57 +517,55 @@ main{
     font-size: large;
 }
 
-.fourth{
+.fourth {
     width: 100%;
     margin-top: 25px;
 }
 
-.fourth>.container{
-    display: flex;
+.fourth > p {
+    font-size: x-large;
+    font-weight: 800;
+    margin: 5px 0 20px 5px;
+}
+
+.fourth > .container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 10px;
 }
 
-.fourth p{
-    display: block;
-    position: relative;
-    top: 5px;
-    left: 5px;
-    font-size: x-large;
-    margin-bottom: 20px;
-    font-weight: 800;
-}
-
-.fourth>.container>a{
-    width: 190px;
-    height: 310px;
+.fourth > .container > a {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    height: auto;
     text-decoration: none;
     color: black;
-    flex-shrink: 0;
+    overflow: hidden;
 }
 
-.fourth>.container>a img{
-    position: relative;
-    top: 5px;
-    left: 5px;
-    border-radius: 8px;
-}
-
-.fourth>.container>a h5{
+.fourth > .container > a img {
     display: block;
-    position: relative;
-    top: 5px;
-    left: 5px;
-    font-weight: 200;
-    font-size: medium;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
 }
 
-.fourth>.container>a p{
-    display: block;
-    position: relative;
-    top: 5px;
-    left: 5px;
-    font-size: medium;
-    margin-top: 5px;
+.fourth > .container > a h5 {
+    margin: 8px 5px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+.fourth > .container > a p {
+    margin: 5px;
+    font-size: 14px;
+    font-weight: 700;
 }
 
 .fifth{
@@ -584,53 +613,122 @@ main{
     font-size: larger;
 }
 
-.sixth{
-    width: 80%;
+.sixth-wrapper {
+    width: 100%;
+    position: relative;
     margin-top: 45px;
-    overflow-x: auto;
+    display: flex;
+    align-items: center;
+}
+
+
+.sixth {
+    width: 100%;
+    margin: 0;
+    padding: 5px 0;
     display: flex;
     gap: 25px;
-    margin-left: 80px;
+
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
 }
 
-.sixth a{
+.sixth::-webkit-scrollbar {
+    display: none;
+}
+
+.sixth a {
     width: 66px;
+    min-width: 66px;
     height: 96px;
     flex-shrink: 0;
+
     text-decoration: none;
     color: black;
 }
 
-.sixth>a p{
+
+.sixth a img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.sixth > a p {
     margin-top: 2px;
     font-size: small;
-    position: relative;
-    left: 10%;
+    text-align: center;
 }
 
-.seventh{
+
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 50%;
+    background-color: white;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.left-btn {
+    left: 0;
+}
+
+
+.right-btn {
+    right: 0;
+}
+
+
+.scroll-btn.hidden {
+    display: none;
+}
+
+
+.seventh {
     width: 100%;
     margin-top: 35px;
+
     display: grid;
-    grid-template-columns: repeat(4,1fr);
-    row-gap: 15px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 15px;
 }
 
-.seventh>a{
-    width: 290px;
-    height: 480px;
+.seventh > a {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+
     text-decoration: none;
     color: black;
-    flex-shrink: 0;
+
     border-radius: 8px;
 }
 
-.seventh>a img{
-    display: block;
-    position: relative;
-    left: 10px;
-    top: 10px;
-    border-radius: 8px;
+.seventh > a img {
+    width: calc(100% - 20px);
+    max-width: 100%;
+    height: 260px;
+
+    object-fit: contain;
 }
 
 .seventh>a>#id1{
@@ -668,17 +766,484 @@ main{
 }
 
 
-window.addEventListener("scroll",()=>{
-    let category=document.querySelector(".first")
-    if(!category) return;
+@media screen and (max-width: 1200px) {
 
-    if(window.scrollY>50){
+    nav,
+    main {
+        width: 90%;
+    }
+
+    .first {
+        gap: 12px;
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .first::-webkit-scrollbar,
+    .sixth::-webkit-scrollbar {
+        display: none;
+    }
+
+     .fourth > .container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .seventh {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        column-gap: 10px;
+    }
+
+    .seventh > a {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .sixth {
+        width: 100%;
+        margin-left: 0;
+    }
+
+}
+
+
+@media screen and (max-width: 900px) {
+
+    nav,
+    main {
+        width: 96%;
+    }
+
+    nav {
+        height: 125px;
+    }
+
+    nav > .upper {
+        margin-top: 5px;
+    }
+
+    nav > .lower > .search {
+        width: 65%;
+    }
+
+    nav > .lower > .search > input {
+        width: 95%;
+        margin-left: 0;
+        font-size: 15px;
+    }
+
+    nav > .lower > .dropdown > a,
+    nav > .lower > .cart > a {
+        margin-left: 12px;
+    }
+
+    .first {
+        top: 124px;
+        gap: 10px;
+    }
+
+    .first a {
+        width: 65px;
+    }
+
+    .second {
+        margin-top: 15px;
+    }
+
+    .third {
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .third::-webkit-scrollbar,
+    .fourth > .container::-webkit-scrollbar,
+    .fifth > .container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .fourth > .container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .sixth {
+        gap: 18px;
+    }
+
+    .seventh {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .seventh > a {
+        height: auto;
+        min-width: 0;
+        padding-bottom: 12px;
+    }
+
+    .seventh > a img {
+        width: calc(100% - 20px);
+        max-width: 100%;
+        height: 250px;
+        object-fit: contain;
+    }
+
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    nav,
+    main {
+        width: 100%;
+    }
+
+    nav {
+        height: 115px;
+        padding: 0 10px;
+        margin-bottom: 5px;
+    }
+
+    nav > .upper {
+        margin: 5px 0 8px;
+        align-items: center;
+    }
+
+    nav > .upper > .left {
+        gap: 10px;
+        margin: 5px 0;
+    }
+
+    nav > .upper > .left > .flipbox a,
+    nav > .upper > .left > .travel a {
+        display: block;
+        width: 55px;
+        height: 35px;
+    }
+
+    nav > .upper > .right {
+        margin: 5px 0;
+        font-size: 10px;
+        gap: 0;
+    }
+
+    nav > .upper > .right p {
+        text-align: right;
+    }
+
+    nav > .lower {
+        align-items: center;
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    nav > .lower > .search {
+        width: 60%;
+    }
+
+    nav > .lower > .search > input {
+        width: 100%;
+        height: 38px;
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    nav > .lower > .dropdown {
+        margin-top: 0;
+        font-size: 12px;
+    }
+
+    nav > .lower > .dropdown > a,
+    nav > .lower > .cart > a {
+        margin-left: 0;
+        font-size: 12px;
+    }
+
+    nav > .lower > .cart {
+        margin-top: 0;
+    }
+
+    .dropdown-content {
+        width: 180px;
+        right: 0;
+    }
+
+    .first {
+        top: 114px;
+        margin-top: 5px;
+        padding: 5px 8px;
+        gap: 12px;
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .first::-webkit-scrollbar {
+        display: none;
+    }
+
+    .first a {
+        width: 58px;
+        min-width: 58px;
+        height: 70px;
+    }
+
+    .first > a img {
+        width: 28px;
+        height: 35px;
+    }
+
+    .first > a p {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+    .first.scrolled a {
+        height: 30px;
+    }
+
+    .second {
+        margin-top: 10px;
+    }
+
+    .second > .container {
+        gap: 5px;
+    }
+
+    .second > .container > a {
+        flex: 0 0 100%;
+    }
+
+    .second > .container img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .second > .dots {
+        padding: 8px;
+    }
+
+    .third {
+        margin-top: 12px;
+        gap: 8px;
+    }
+
+    .third a {
+        width: 145px;
+        min-width: 145px;
+        height: 220px;
+        gap: 8px;
+    }
+
+    .third img {
+        width: 145px;
+        height: 185px;
+        object-fit: contain;
+    }
+
+    .third p {
+        font-size: 13px;
+    }
+
+    .fourth,
+    .fifth {
+        margin-top: 18px;
+    }
+
+    .fourth p,
+    .fifth > p {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .fourth > .container,
+    .fifth > .container {
+        overflow-x: auto;
+        gap: 8px;
+        scrollbar-width: none;
+    }
+
+    .fourth > .container > a {
+        width: 145px;
+        min-width: 145px;
+        height: 260px;
+    }
+
+    .fourth > .container > a img {
+        width: 135px;
+        height: 175px;
+        object-fit: contain;
+    }
+
+    .fourth > .container > a h5 {
+        font-size: 12px;
+    }
+
+    .fourth > .container > a p {
+        font-size: 13px;
+    }
+
+    .fifth > .container > a {
+        width: 160px;
+        min-width: 160px;
+        height: 230px;
+    }
+
+    .fifth > .container > a img {
+        width: 155px;
+        height: 170px;
+        object-fit: contain;
+    }
+
+    .fifth > .container > a p {
+        font-size: 13px;
+        margin-top: 12px;
+        left: 10px;
+    }
+
+    .sixth {
+        width: 100%;
+        margin: 25px 0 0;
+        padding: 0 10px;
+        gap: 15px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .sixth a {
+        width: 60px;
+        min-width: 60px;
+        height: 90px;
+    }
+
+    .sixth a img {
+        width: 55px;
+        height: 55px;
+        object-fit: contain;
+    }
+
+    .sixth > a p {
+        font-size: 10px;
+        left: 0;
+        text-align: center;
+    }
+
+    .sixth-wrapper {
+        margin-top: 25px;
+    }
+
+    .sixth {
+        gap: 15px;
+    }
+
+    .scroll-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 18px;
+    }
+
+
+    .seventh {
+        width: 100%;
+        margin-top: 20px;
+        padding: 0 8px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px 8px;
+    }
+
+    .seventh > a {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        padding-bottom: 10px;
+        overflow: hidden;
+    }
+
+    .seventh > a img {
+        width: calc(100% - 12px);
+        height: 180px;
+        left: 6px;
+        top: 5px;
+        object-fit: contain;
+    }
+
+    .seventh > a > #id1 {
+        font-size: 12px;
+        margin-top: 15px;
+        left: 6px;
+    }
+
+    .seventh > a > #id2 {
+        font-size: 13px;
+        left: 6px;
+    }
+
+    .seventh > a > #id3 {
+        font-size: 10px;
+        left: 6px;
+    }
+
+     .fourth > .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+
+@media screen and (max-width: 380px) {
+
+    nav {
+        padding: 0 6px;
+    }
+
+    nav > .upper > .right {
+        font-size: 9px;
+    }
+
+    nav > .lower > .search {
+        width: 55%;
+    }
+
+    nav > .lower > .dropdown > a,
+    nav > .lower > .cart > a {
+        font-size: 10px;
+    }
+
+    .seventh > a img {
+        height: 150px;
+    }
+
+    .seventh > a > #id1 {
+        font-size: 11px;
+    }
+
+}
+
+
+
+
+window.addEventListener("scroll", function () {
+
+    const category = document.querySelector(".first");
+
+    if (!category) return;
+
+    if (window.scrollY > 50) {
         category.classList.add("scrolled");
     }
-    else{
+    else {
         category.classList.remove("scrolled");
     }
-})
+
+});
+
+
 
 const container = document.querySelector(".second .container");
 const carousel = document.querySelector(".second");
@@ -687,68 +1252,228 @@ const dots = document.querySelectorAll(".second .dot");
 let index = 0;
 let interval;
 let resetTimeout;
+
 const originalSlides = 4;
-const slidewidth=466
+
+
+
+function getSlideWidth() {
+
+    const firstSlide = container.querySelector("a");
+
+    if (!firstSlide) return 0;
+
+    const gap = parseFloat(
+        getComputedStyle(container).gap
+    ) || 0;
+
+    return firstSlide.getBoundingClientRect().width + gap;
+
+}
 
 
 function updateDots() {
+
     dots.forEach(function (dot, i) {
-        dot.classList.toggle("active", i === index % originalSlides);
+
+        dot.classList.toggle(
+            "active",
+            i === index % originalSlides
+        );
+
     });
+
 }
 
+
 function moveSlide() {
+
     if (!container) return;
 
     index++;
+
     container.style.transition = "transform 0.5s ease";
-    container.style.transform = `translateX(-${index * slidewidth}px)`;
+
+    container.style.transform =
+        `translateX(-${index * getSlideWidth()}px)`;
+
     updateDots();
+
+
 
     if (index === originalSlides) {
+
         clearTimeout(resetTimeout);
+
         resetTimeout = setTimeout(function () {
+
             container.style.transition = "none";
+
             index = 0;
+
             container.style.transform = "translateX(0)";
+
+            // Force browser to apply reset
+
             container.offsetHeight;
+
             container.style.transition = "transform 0.5s ease";
+
             updateDots();
+
         }, 500);
+
     }
+
 }
+
 
 function startSlide() {
+
     if (!container) return;
+
     clearInterval(interval);
+
     interval = setInterval(moveSlide, 2000);
+
 }
+
+
 
 function stopSlide() {
+
     clearInterval(interval);
+
 }
 
+
+
 if (container && carousel) {
+
     updateDots();
+
     startSlide();
+
+
     carousel.addEventListener("mouseenter", stopSlide);
+
     carousel.addEventListener("mouseleave", startSlide);
+
+
+    window.addEventListener("resize", function () {
+
+        clearTimeout(resetTimeout);
+
+        if (index >= originalSlides) {
+            index = 0;
+        }
+
+        container.style.transition = "none";
+
+        container.style.transform =
+            `translateX(-${index * getSlideWidth()}px)`;
+
+        updateDots();
+
+    });
+
 }
 
 
 const params = new URLSearchParams(window.location.search);
+
 const selectedCategory = params.get("category") || "Foryou";
+
 const categoryLinks = document.querySelectorAll(".first a");
 
+
 categoryLinks.forEach(function (link) {
-    const nameElement = link.querySelector(" p");
+
+    const nameElement = link.querySelector("p");
+
     if (!nameElement) return;
 
     const categoryName = nameElement.textContent.trim();
-    if (categoryName.toLowerCase() === selectedCategory.toLowerCase()) {
+
+    if (
+        categoryName.toLowerCase() ===
+        selectedCategory.toLowerCase()
+    ) {
+
         link.classList.add("active");
+
     }
+
 });
+
+
+
+
+
+const sixthContainer = document.querySelector(".sixth");
+
+const leftButton = document.querySelector(".left-btn");
+const rightButton = document.querySelector(".right-btn");
+
+
+if (sixthContainer && leftButton && rightButton) {
+
+
+    function updateScrollButtons() {
+
+        const maxScroll =
+            sixthContainer.scrollWidth - sixthContainer.clientWidth;
+
+        leftButton.classList.toggle(
+            "hidden",
+            sixthContainer.scrollLeft <= 1
+        );
+
+        rightButton.classList.toggle(
+            "hidden",
+            sixthContainer.scrollLeft >= maxScroll - 1
+        );
+
+    }
+
+
+
+    rightButton.addEventListener("click", function () {
+
+        sixthContainer.scrollBy({
+            left: sixthContainer.clientWidth * 0.7,
+            behavior: "smooth"
+        });
+
+    });
+
+    leftButton.addEventListener("click", function () {
+
+        sixthContainer.scrollBy({
+            left: -sixthContainer.clientWidth * 0.7,
+            behavior: "smooth"
+        });
+
+    });
+
+
+
+    sixthContainer.addEventListener(
+        "scroll",
+        updateScrollButtons
+    );
+
+
+    window.addEventListener(
+        "resize",
+        updateScrollButtons
+    );
+
+
+    updateScrollButtons();
+
+}
+
 
 
 
