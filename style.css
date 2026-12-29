@@ -1,485 +1,337 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card</title>
+    <link rel="stylesheet" href="./Product.css">
+</head>
+<body>
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f1f3f6;
-}
+    <nav>
+        <div class="flipbox"><a href=""><img src="./assets/nav1.png" alt=""></a></div>
+        <input type="text" class="search" placeholder="Search For Products">
+        
+         <div class="dropdown login">
+                    <a href="">Login</a>
 
-nav {
-    width: 80%;
-    height: 120px;
-    margin: 0 auto;
-    padding: 14px 25px;
+                    <div class="dropdown-content login-content">
+                            
+                        <div class="signup">
+                                <p>New customer?</p>
+                                <a href="">Sign Up</a>
+                            </div>
 
-    background-color: white;
+                            <a href=""> My Profile</a>
+                            <a href=""> Flipkart Plus Zone</a>
+                            <a href="">Orders</a>
+                            <a href="">Wishlist</a>
+                            <a href="">Become a Seller</a>
+                            <a href="">Rewards</a>
+                            <a href="">Gift Cards</a>
+                            <a href="">Notification Preferences</a>
+                            <a href="">24x7 Customer Care</a>
+                            <a href="">Advertise</a>
+                            <a href="">Download App</a>
 
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+                    </div>
+            </div>
 
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
+        <div class="dropdown">
+                        <a href="">More </a>
+
+                        <div class="dropdown-content more-content">
+                            <h4>More</h4>
+                            <a href="">Become a Seller</a>
+                            <a href="">Notification Settings</a>
+                            <a href="">24x7 Customer Care</a>
+                            <a href="">Advertise on Flipkart</a>
+                    </div>
+        </div>
+
+        <div class="cart">
+            <a href="">Cart</a>
+        </div>
 
 
+    </nav>
+    
+    <section>
 
-nav > .upper {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
 
-nav > .upper > .left {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-}
+    <main>
 
-nav > .upper > .left > div > a > img {
-    width: 100px;
-    height: 40px;
-    object-fit: contain;
-    display: block;
-}
+        <div class="left">
+            <a href=""><img id="i1" src="./assets/i1.png" alt=""></a>
+            <a href=""><img id="i2" src="./assets/i2.png" alt=""></a>
+            <a href=""><img id="i3" src="./assets/i3.png" alt=""></a>
+            <a href=""><img id="i4" src="./assets/i4.png" alt=""></a>
+            <a href=""><img id="i4" src="./assets/i4.png" alt=""></a>
+        </div>
 
-nav > .upper > .right {
-    flex-shrink: 0;
-}
+        <div class="right">
+            
+            <div class="container1">
+                <a href="">A</a>
+                <a href=""><p>Apple iphone 18 pro <br> <span>From 160900</span> </p></a>
+                <a href=""><img src="./assets/11.png" alt=""></a>
+            
+            </div>
 
-nav > .upper > .right > a {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    color: #212121;
-    font-size: 14px;
-    font-weight: 600;
-    white-space: nowrap;
-}
+            <p><span>Selected Color: </span>Burgundy</p>
 
-nav > .upper > .right > a > span {
+            <div class="container2">
+                <div class="box"><a href=""><img src="./assets/p1.png" alt=""></a></div>
+                <div class="box"><a href=""><img src="./assets/p1.png" alt=""></a></div>
+                <div class="box"><a href=""><img src="./assets/p1.png" alt=""></a></div>
+                <div class="box"><a href=""><img src="./assets/p1.png" alt=""></a></div>
+            </div>
+
+           <p><span>Variant: </span>256 GB</p>
+
+           <div class="container3">
+
+            <a href=""> 
+                <p id="ft">256 GB</p> 
+                <p id="lt">164900</p> 
+            </a>
+
+            <a href=""> 
+                <p id="ft">512 GB</p> 
+                <p id="lt">189900</p>    
+            </a>
+
+            <a href=""> 
+                <p id="ft">1 TB</p> 
+                <p id="lt">239900</p> 
+            </a>
+
+           </div>
+
+        <h5>Apple iPhone 18 Pro (Burgundy, 256 GB)</h5>
+        
+           <div class="tag">
+            <a href="">
+                <div class="first">4.6</div>
+                <div class="second">753</div>
+            </a>
+           </div>
+
+           <p class="price">164900</p>
+
+
+    
+    <div class="container4">
+        <img src="./assets/wow.png" alt="">
+        <p>Apply offers for maximum savings</p>
+    </div>
+
+    <div class="container5">
+        
+        <div class="top">
+            
+            <div class="left">
+                <h4>160900</h4>
+                <p>Lowest Price for you</p>
+            </div>
+            
+            <div class="right">
+                <h4>26650 X 6m</h4>
+                <p>Pay 159900 .No cost EMI</p>
+            </div>
+        </div>
+
+
+        <div class="middle">
+            <p class="first">Exchange offer Not available at this pincode</p>
+            <p class="second">Upto 70,150</p>
+            <p class="third">Change pincode to exchange item</p>
+        </div>
+
+
+        <div class="lower">
+            <div class="up">
+                <p>Bank offers</p>
+                <a href="">View EMI offers</a>
+            </div>
+            <div class="down">
+                <div class="left">
+                    <h5>4000 off <span><a href="">Apply</a></span> <br> SBI</h5>
+                    
+                    <p>Credit Card</p>
+                </div>
+
+                <div class="right">
+                    <h5>4000 off <span><a href="">Apply</a></span> <br> Flipkart Axis</h5>
+                    <p>Credit Card</p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="container6">
+
+        <h5>Delivery details</h5>
+        <div id="id1"><a href=""><span>Location not set</span> Select delivery location</a></div>
+        <div id="id2"><a href="">Delivery by <span>Friday, 1 Jan</span></a></div>
+        <div id="id3"><p>Seller: NGVIR Retails <a href="" class="seller">See other sellers</a> <br> <span>6 years with Flipkart</span> </p></div>
+
+    </div>
+
+
    
-    color: #2a76f2;
-    font-size: 14px;
-    margin-top: 4px;
+
+
+    <div class="container8">
+        <h5>Shop with peace of mind</h5>
+        <button id="show8" >U</button>
+        <div class="hidden" id="h8">
+            <div class="box2"> <img src="./assets/13.png" alt=""> <p>Apple one (1) Year Limited Warranty</p></div>
+            <div class="box3">
+                <div class="b1"><img src="./assets/s1.png" alt=""> <p>7-day<br>brand support</p></div>
+                <div class="b2"><img src="./assets/s2.png" alt=""> <p>cash on<br>Delivery</p></div>
+                <div class="b3"><img src="./assets/s3.png" alt=""> <p>Flipkart<br>Assured</p> </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container9">
+        <h5>Product Highlights</h5>
+        <button id="show9">U</button>
+        <div class="hidden" id="h9">
+            <div class="b1"><img src="./assets/ph1.png" alt=""> <p>256 GB ROM</p></div>
+            <div class="b2"> <img src="./assets/ph2.png" alt=""> <p>A19 Chip, 6 Core Processor</p> </div>
+            <div class="b3"> <img src="./assets/ph3.png" alt=""> <p>48MP + 48Mp Rear Camera</p></div>
+            <div class="b4"> <img src="./assets/ph4.png" alt=""> <p>18MP Front Camera</p></div>
+            <div class="b5"> <img src="./assets/ph5.png" alt=""> <p>6.3 inch All Screen OLED</p></div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+    <div class="container7">
+        <button class="cart">C</button>
+        <button class="emi">Buy with EMI <br><span>From 30545/m</span></button>
+        <button class="now"><span>Buy now</span><br>at 89100</button>
+    </div>
+
+    </div>
+
+    </main>
+
+    </section>
+
+    <section class="section2" id="extend">
+
+
+            <a href=""> <img src="./assets/71.png" alt=""> <p id="id1">Signature 27 Pantone</p> <p id="id2"><span>1,99,999</span> 1,34,999</p> <p id="id3">1,20,999 with bank offer</p> </a>
+            <a href=""> <img src="./assets/72.png" alt=""> <p id="id1">Vihagi Cosmetic Bag</p> <p id="id2"><span>999</span> 230</p> <p id="id3">218 with Bank Offer</p> </a>
+            <a href=""> <img src="./assets/73.png" alt=""> <p id="id1">GeniuneMart 18 Pro</p> <p id="id2">172</p> <p id="id3"></p> </a>
+            <a href=""> <img src="./assets/74.png" alt=""> <p id="id1">Apple 18 pro max</p> <p id="id2">2,04,900</p> <p id="id3"></p> </a>
+
+            <a href=""> <img src="./assets/74.png" alt=""> <p id="id1">Apple 18 pro max</p> <p id="id2">2,04,900</p> <p id="id3"></p> </a>
+            <a href=""> <img src="./assets/73.png" alt=""> <p id="id1">GeniuneMart 18 Pro</p> <p id="id2">172</p> <p id="id3"></p> </a>
+            <a href=""> <img src="./assets/72.png" alt=""> <p id="id1">Vihagi Cosmetic Bag</p> <p id="id2"><span>999</span> 230</p> <p id="id3">218 with Bank Offer</p> </a>
+            <a href=""> <img src="./assets/71.png" alt=""> <p id="id1">Signature 27 Pantone</p> <p id="id2"><span>1,99,999</span> 1,34,999</p> <p id="id3">1,20,999 with bank offer</p> </a>
+
+
+            <a href=""> <img src="./assets/71.png" alt=""> <p id="id1">Signature 27 Pantone</p> <p id="id2"><span>1,99,999</span> 1,34,999</p> <p id="id3">1,20,999 with bank offer</p> </a>
+            <a href=""> <img src="./assets/72.png" alt=""> <p id="id1">Vihagi Cosmetic Bag</p> <p id="id2"><span>999</span> 230</p> <p id="id3">218 with Bank Offer</p> </a>
+            <a href=""> <img src="./assets/73.png" alt=""> <p id="id1">GeniuneMart 18 Pro</p> <p id="id2">172</p> <p id="id3"></p> </a>
+            <a href=""> <img src="./assets/74.png" alt=""> <p id="id1">Apple 18 pro max</p> <p id="id2">2,04,900</p> <p id="id3"></p> </a>
+
+
+            <a href=""> <img src="./assets/74.png" alt=""> <p id="id1">Apple 18 pro max</p> <p id="id2">2,04,900</p> <p id="id3"></p> </a>
+            <a href=""> <img src="./assets/73.png" alt=""> <p id="id1">GeniuneMart 18 Pro</p> <p id="id2">172</p> <p id="id3"></p> </a>
+            <a href=""> <img src="./assets/72.png" alt=""> <p id="id1">Vihagi Cosmetic Bag</p> <p id="id2"><span>999</span> 230</p> <p id="id3">218 with Bank Offer</p> </a>
+            <a href=""> <img src="./assets/71.png" alt=""> <p id="id1">Signature 27 Pantone</p> <p id="id2"><span>1,99,999</span> 1,34,999</p> <p id="id3">1,20,999 with bank offer</p> </a>
+
+
+
+
+            <a href=""> <img src="./assets/71.png" alt=""> <p id="id1">Signature 27 Pantone</p> <p id="id2"><span>1,99,999</span> 1,34,999</p> <p id="id3">1,20,999 with bank offer</p> </a>
+            <a href=""> <img src="./assets/72.png" alt=""> <p id="id1">Vihagi Cosmetic Bag</p> <p id="id2"><span>999</span> 230</p> <p id="id3">218 with Bank Offer</p> </a>
+            <a href=""> <img src="./assets/73.png" alt=""> <p id="id1">GeniuneMart 18 Pro</p> <p id="id2">172</p> <p id="id3"></p> </a>
+            <a href=""> <img src="./assets/74.png" alt=""> <p id="id1">Apple 18 pro max</p> <p id="id2">2,04,900</p> <p id="id3"></p> </a>
+
+    </section>
+
+
+    <script src="./product.js"></script>
+</body>
+</html>
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-
-
-nav > .lower {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-nav > .lower > input {
-    flex: 1;
-    height: 40px;
-    padding: 0 15px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
-    outline: none;
-    background-color: #f0f5ff;
-    font-size: 14px;
-}
-
-nav > .lower > .button {
-    padding: 10px 18px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-nav > .lower > .button > a {
-    text-decoration: none;
-    color: #212121;
-    font-size: 15px;
-}
-
-main {
-    width: 80%;
-    margin: 0 auto;
-}
-
-main > .first {
+body{
     width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    padding: 15px 10px;
-    background-color: white;
-    margin-top: 10px;
-     
-    position: sticky;
-    top: 120px;
-    z-index: 99;
-}
-
-main > .first > .box {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    flex: 1;
-    min-width: 0;
-}
-
-main > .first > .box > a > .img {
-    width: 60px;
-    height: 60px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    height: 60px;
-    overflow: hidden;
-    transition: height 0.3s ease, opacity 0.3s ease;
 }
 
 
-main > .first.scrolled > .box > a > .img {
-    height: 0;
-    opacity: 0;
-}
-
-main > .first > .box > a > .img > img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-main > .first > .box > a > .content {
-    text-align: center;
-    margin-top: 8px;
-}
-
-main > .first > .box > a > .content > p {
-    font-size: 13px;
-    color: #212121;
-    font-weight: 500;
-    white-space: nowrap;
-    text-decoration: none;
-}
-
-
-
-.second {
-    width: 80%;
-    margin: 15px auto;
-    overflow: hidden;
-}
-
-.second > .container {
-    display: flex;
-    gap: 20px;
-    transition: transform 0.5s ease;
-}
-
-.second > .container > .box {
-    width: 300px;
-    height: 200px;
-    flex-shrink: 0;
-}
-
-.second > .container > .box > img {
-    width: 300px;
-    height: 200px;
-    object-fit: cover;
-    display: block;
-}
-
-.third {
-    width: 80%;
-    margin: 15px 0;
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    background-color: white;
-    padding: 15px;
-}
-
-.third > div {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.third > div > .img {
-    width: 100%;
-    height: 200px;
-}
-
-.third > div > .img > img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-}
-
-.third > div > .content {
-    width: 100%;
-    padding: 10px;
-}
-
-.third > div > .content > h5 {
-    font-size: 15px;
-    font-weight: 600;
-    margin-bottom: 5px;
-}
-
-.third > div > .content > p {
-    font-size: 14px;
-    color: #212121;
-}
-
-
-.fourth {
-    width: 80%;
-    margin: 15px 0px;
-    background-color: white;
-    padding: 15px;
-}
-
-.fourth > .container {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-}
-
-.fourth > .container > div {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.fourth > .container > div > .img {
-    width: 100%;
-    height: 200px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.fourth > .container > div > .img > img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-.fourth .content .title p {
-    font-size: 14px;
-    font-weight: 500;
-    margin-bottom: 8px;
-}
-
-.fourth .content .value #s1 {
-    text-decoration: line-through;
-    color: grey;
-    font-size: 13px;
-    margin-right: 8px;
-}
-
-.fourth .content .value #s2 {
-    font-size: 15px;
-    font-weight: bold;
-    color: #212121;
-}
-
-.fourth .content .offer p {
-    font-size: 12px;
-    color: green;
-    margin-top: 8px;
-}
-
-main > .fifth {
-    height: 800px;
-    background-color: rgb(238, 50, 50);
-    margin: 20px;
-    border-radius: 20px;
-
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-}
-
-main > .fifth > div {
-    height: 700px;
-    width: 300px;
-    background-color: white;
-    border-radius: 8px;
-    cursor: pointer;
-    overflow: hidden;
-}
-
-main > .fifth > div > img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-
-main > .sixth {
-    height: 450px;
-    display: grid;
-    grid-template-columns: repeat(3, 200px);
-    grid-template-rows: repeat(2, 200px);
-    gap: 10px;
-}
-
-main > .sixth > div {
-    height: 200px;
-    width: 200px;
-    background-color: aliceblue;
-    background-size: cover;
-    background-position: center;
-    border-radius: 7px;
-    cursor: pointer;
-    position: relative;
-    top: 10px;
-    left: 10px;
-}
-
-main > .sixth > .box1 {
-    background-image: url("./assets/61.png");
-}
-
-main > .sixth > .box2 {
-    background-image: url("./assets/62.png");
-}
-
-main > .sixth > .box3 {
-    background-image: url("./assets/63.png");
-}
-
-main > .sixth > .box4 {
-    background-image: url("./assets/64.png");
-}
-
-main > .sixth > .box5 {
-    background-image: url("./assets/65.png");
-}
-
-main > .sixth > .box6 {
-    background-image: url("./assets/66.png");
-}
-
-
-main > .seventh {
-    width: 100%;
-    overflow-x: auto;
-    overflow-y: hidden;
-    background-color: white;
-}
-
-main > .seventh > .container {
-    width: max-content;
-    display: flex;
-    gap: 20px;
-    padding: 15px;
-}
-
-main > .seventh > .container > .box {
-    width: 100px;
-    flex-shrink: 0;
-    text-align: center;
-}
-
-main > .seventh .box img {
-    width: 70px;
+nav{
     height: 70px;
-    object-fit: contain;
-}
-
-main > .seventh .box .content p {
-    font-size: 13px;
-    text-align: center;
-    margin-top: 8px;
-}
-
-main > .eighth {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
     width: 100%;
-    margin-top: 20px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-main > .eighth > .box {
-    height: 300px;
-    min-width: 0;
+    position: sticky;
+    z-index: 9999;
+    top: 0;
+    padding: 10px 20px;
     background-color: white;
+    border-bottom: 1px solid rgb(209, 209, 209);
+}
+
+nav>.flipbox img{
+    height: 40px;
+    width: 100px;
     border-radius: 10px;
-    padding: 10px;
 }
 
-main > .eighth > .box > .img {
-    width: 100%;
-    height: 160px;
-    position: relative;
-    background-color: rgba(239, 239, 239, 0.895);
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-main > .eighth > .box > .img > img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-}
-
-main > .eighth > .box > .content {
-    margin-top: 10px;
+nav>input{
+    height: 50px;
+    width: 800px;
     padding: 5px;
+    border-radius: 7px;
+    border: 1px solid skyblue;
+    font-size: medium;
+   
 }
 
-main > .eighth > .box > .content > .title > p {
-    font-size: 14px;
-    margin-bottom: 10px;
+nav>.cart{
+   margin-top: 10px;
 }
 
-main > .eighth > .box > .content > .title > p > span {
-    font-weight: bold;
+nav>.cart a{
+    text-decoration: none;
+    color: black;
 }
 
-main > .eighth > .box > .content > .value > p {
-    margin-bottom: 10px;
-    font-size: 14px;
-}
-
-main > .eighth > .box > .content > .value > p > #s1 {
-    text-decoration: line-through;
-    color: grey;
-}
-
-main > .eighth > .box > .content > .value > p > #s2 {
-    background-color: red;
-    color: white;
-    border-radius: 2px;
-    margin-left: 3px;
-}
-
-main > .eighth > .box > .content > .offer > p {
-    font-size: 12px;
-    color: blue;
-}
-
-.dropdown {
+.dropdown{
     position: relative;
+    margin-top: 10px;
 }
 
-.dropdown > a {
+.dropdown a{
     text-decoration: none;
     color: black;
     display: flex;
@@ -500,501 +352,717 @@ main > .eighth > .box > .content > .offer > p {
     padding: 15px 0;
 }
 
+.dropdown-content a {
+  padding: 10px 20px;
+}
+
+.dropdown-content a:hover {
+  background-color: #f5f5f5;
+}
+
 .dropdown:hover .dropdown-content {
-    display: block;
+  display: block;
 }
 
-.login-content {
-    width: 350px;
+
+section{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 65%;
+    height: fit-content;
 }
 
-.login-content .signup {
+main{
+    width: 100%;
     display: flex;
     justify-content: space-between;
-    padding: 12px 20px;
-    border-bottom: 1px solid #ddd;
 }
 
-.login-content .signup a {
-    color: #2874f0;
-    font-weight: bold;
+
+main>.left{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    row-gap: 15px;
+    column-gap: 15px;
+    margin-left: 20px;
+    width: 40%;
+    height: fit-content;
 }
 
-.login-content > a {
-    display: block;
-    padding: 12px 20px;
+main>.left>a{
+    height: 445px;
+    width: 340px;
+    background-color: rgb(201, 201, 201);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+main>.left>a>#i1{
+    position: relative;
+    top: 20px;
+    left: 7px;
+}
+
+main>.left>a>#i2{
+    position: relative;
+    top: 10px;
+    left: 45px;
+}
+
+main>.left>a>#i3{
+    position: relative;
+    top: 50px;
+    left: 2px;
+}
+
+main>.left>a>#i4{
+    position: relative;
+    top: 50px;
+    left: 2px;
+}
+
+main>.right{
+    width: 40%;
+}
+
+
+main>.right>.container1{
+    display: flex;
     text-decoration: none;
-    color: #333;
-    font-size: 15px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+    margin-left: 20px;
+    background-color: rgb(254, 238, 255);
+    padding: 5px 20px;
+    border-radius: 15px;
+    margin-right: 20px;
+    position: relative;  
 }
 
-.more-content {
-    width: 300px;
-}
-
-.more-content h4 {
-    padding: 10px 20px;
-}
-
-.more-content > a {
-    display: block;
-    padding: 12px 20px;
+main>.right>.container1>a{
     text-decoration: none;
-    color: #333;
-    font-size: 15px;
-}
-
-.dropdown-content > a:hover {
-    background-color: #f1f3f6;
+    color: black;
+     flex-shrink: 0;
 }
 
 
-/* CATEGORY LINKS AND ACTIVE CATEGORY */
-main > .first > .box > a {
+main>.right>.container1>a span{
+    margin-left: 18px;
+    font-weight: 900;
+    margin-top: 8px;
+}
+
+main>.right p{
+    display: block;
+    position: relative;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+main>.right>.container2{
+    margin-top: 20px;
+    margin-left: 20px;
+    display: flex;
+    gap: 8px;
+}
+
+main>.right>.container2>.box{
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+     border-radius: 10px;
+     overflow: hidden;
+}
+
+main>.right>.container2>.box img{
+    position: relative;
+    left: 15px;
+    border-radius: 5px;
+}
+
+main>.right>.container3{
+    margin-top: 20px;
+    margin-left: 20px;
+    display: flex;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+main>.right>.container3 a{
+    height: 80px;
+    width: 150px;
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 0;
+}
+
+main>.right>.container3>a #ft{
+    display: block;
+    flex-shrink: 0;
+    position: relative;
+    top: 0px;
+    right: 7px;
+    border-bottom: 1px solid rgb(177, 177, 177);
+    font-weight: 700;
+}
+
+main>.right>.container3>a #lt{
+    display: block;
+    flex-shrink: 0;
+    position: relative;
+    bottom: 5px;
+    right: 8px;
+    font-weight: 700;
+}
+
+
+
+main>.right h5{
+    display: block;
+    position: relative;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: medium;
+}
+
+main>.right>.tag{
+    margin-top: 10px;
+    margin-left: 20px;
+    width: fit-content;
+    background-color: rgb(211, 211, 211);
+    border-radius: 6px;
+}
+
+
+
+main>.right>.tag a{
+    display: flex;
+    margin: 2px;
+    flex-shrink: 0;
+    gap: 8px;
+    color: black;
+    text-decoration: none;
+    background-color: rgb(211, 211, 211);
+    border-radius: 6px;
+}
+
+main>.right>.tag>a>.first{
+    border-right: 1px solid grey;
+    padding: 0px 2px;
+}
+
+main>.right>.price{
+    margin-top: 35px;
+    font-size: xx-large;
+    font-weight: bolder;
+    letter-spacing: 2px;
+}
+
+main>.right>.container4{
+    margin-top: 30px;
+    display: flex;
+    gap: 5px;
+    color: white;
+    position: relative;
+    background-color: rgb(49, 79, 214);
+    border-radius: 7px;
+    height: 60px;
+    width: 100%;
+    margin-left: 10px;
+    z-index: 9;
+}
+
+main>.right>.container4 img{
+    position: relative;
+    left: 10px;
+    top: 10px;
+    flex-shrink: 0;
+    height: 30px;
+    width: 30px;
+}
+
+
+main>.right>.container4 p{
+    position: relative;
+    bottom: 5px;
+}
+
+main>.right>.container5{
+    position: relative;
+    z-index: 10;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: -10px;
+    height: fit-content;
+    width: 100%;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgb(232, 249, 255);
+    border: 2px solid skyblue;
+}
+
+main>.right>.container5>.top{
+    margin-top: 3px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 10px;
+  background-color: white;
+  border-radius: 10px;
+  width: 100%;
+  padding: 2px 8px;
+}
+
+main>.right>.container5>.top>.left h4{
+    font-size: large;
+    font-weight: 800;
+}
+
+main>.right>.container5>.top>.left p{
+  font-size: medium;
+  position: relative;
+  right: 20px;
+}
+
+
+main>.right>.container5>.top>.right h4{
+    font-size: large;
+    font-weight: 800;
+}
+
+main>.right>.container5>.top>.right p{
+  font-size: medium;
+  position: relative;
+  right: 20px;
+}
+
+main>.right>.container5>.middle{
+    margin-top: 10px;
+    background-color: white;
+    border-radius: 10px;
+    height: fit-content;
+    width: 100%;
+}
+
+main>.right>.container5>.middle>.first{
+    display: block;
+}
+
+main>.right>.container5>.middle>.second{
+    display: block;
+    font-weight: 800;
+}
+
+main>.right>.container5>.middle>.third{
+    display: block;
+
+}
+
+main>.right>.container5>.lower{
+    width: 100%;
+    margin-top: 25px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+main>.right>.container5>.lower>.up{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+main>.right>.container5>.lower>.down{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    
+}
+
+main>.right>.container5>.lower>.down>.left{
+    display: flex;
+    margin-top: 10px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    border: 1px solid black;
+    width: 40%;
+    border-radius: 9px;
+}
+
+main>.right>.container5>.lower>.down>.right{
+    display: flex;
+    margin-top: 10px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    border: 1px solid black;
+    width: 40%;
+     border-radius: 9px;
+}
+
+main>.right>.container5>.lower>.down>.left>h5>span a{
+   position: relative;
+   left: 30px;
+   text-decoration: none;
+   color: rgb(50, 50, 245);
+}
+
+
+main>.right>.container5>.lower>.down>.right>h5>span a{
+   position: relative;
+   left: 30px;
+   text-decoration: none;
+   color: rgb(50, 50, 245);
+}
+
+
+
+main>.right>.container5>.lower>.down>.left p{
+    display: block;
+   margin-bottom: 5px;
+}
+
+main>.right>.container5>.lower>.down>.right p{
+    display: block;
+   margin-bottom: 5px;
+}
+
+main>.right>.container5>.lower>.up a{
+    color: black;
     text-decoration: none;
-    color: #212121;
-    padding: 5px;
-    border: 2px solid transparent;
+    margin-right: 10px;
+}
+
+main>.right>.container5>.lower>.up p{
+    color: black;
+    text-decoration: none;
+    margin-bottom: 5px;
+    font-size: large;
+    font-weight: 600;
+}
+
+main>.right>.container6{
+    width: 100%;
+    margin-right: 10px;
+}
+
+main>.right>.container6 h5{
+    font-size: x-large;
+}
+
+main>.right>.container6>#id1{
+    margin-top: 20px;
+    margin-left: 15px;
+    display: block;
+    width: 100%;
+    border-radius: 7px;
+    margin-bottom: 5px;
+    background-color: rgb(237, 255, 255);
+    padding: 3px 5px;
+    padding-left: 13px;
+}
+
+main>.right>.container6>#id1>a{
+    text-decoration: none;
+    color: rgb(42, 42, 251);
+    font-weight: 700;
+    font-size: large;
+    
+}
+
+main>.right>.container6>#id1>a span{
+    color: black;
+}
+
+
+main>.right>.container6>#id2{
+    margin-left: 15px;
+    display: block;
+    width: 100%;
+    border-radius: 7px;
+    margin-bottom: 5px;
+    background-color: rgb(240, 240, 240);
+    padding: 3px 5px;
+     padding-left: 13px;
+}
+
+main>.right>.container6>#id2>a{
+    text-decoration: none;
+    color: black;
+     font-size: large;
+    
+}
+
+main>.right>.container6>#id2>a span{
+    font-weight: 700;
+}
+
+
+main>.right>.container6>#id3{
+    margin-left: 15px;
+    display: block;
+    width: 100%;
+    border-radius: 7px;
+    margin-bottom: 5px;
+    background-color: rgb(240, 240, 240);
+    padding: 1px 1px;
+    height: fit-content;
+}
+
+main>.right>.container6>#id3 p{
+    text-decoration: none;
+    color: black;
+    font-size: large;
+}
+
+
+main>.right>.container6>#id3>p a{
+    text-decoration: none;
+    color: rgb(42, 42, 251);
+    font-size: large;
+    margin-left: 150px;
+    font-weight: 600;
+}
+
+main>.right>.container6>#id3>p span{
+    text-decoration: none;
+    color: rgb(134, 134, 134);
+    font-size: medium;
+}
+
+main>.right>.container7{
+    width: 500px;
+    background-color: white;
+    margin-top: 30px;
+    position: sticky;
+    z-index: 12;
+    bottom: 0px;
+    margin-left: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 20px 3px;
+    border-radius: 8px;
+    
+}
+
+main>.right>.container7>.cart{
+    height: 40px;
+    width: 40px;
+    margin-left: 10px;
+    flex-shrink: 0;
+}
+
+main>.right>.container7>.emi{
+    height: 40px;
+    width: 200px;
+    margin-left: 10px;
+     flex-shrink: 0;
+     padding: 0;
+}
+
+main>.right>.container7>.now{
+    height: 40px;
+    width: 200px;
+    margin-left: 10px;
+     flex-shrink: 0;
+     background-color: rgb(255, 255, 34);
+}
+
+
+main>.right>.container7>button span{
+    font-weight: bold;
+}
+
+main>.right>.container7>button{
+    font-size: medium;
+    padding: 2px 5px;
+    border-radius: 8px;
+    border: 1px solid rgb(176, 176, 176);
+}
+
+
+main>.right>.container7>button:hover{
+    cursor: pointer;
+}
+main>.right>.container8{
+    margin-left: 10px;
+    margin-top: 35px;
+    position: relative;
+}
+
+main>.right>.container8 button{
+    position: absolute;
+    cursor: pointer;
+    top: 8px;
+    right: 10px;
+    height: 20px;
+    width: 20px;
+    border-radius: 10px;
+    border: 1px solid rgb(226, 226, 226);
+}
+
+main>.right>.container8 h5{
+    font-size: x-large;
+    font-weight: bolder;
+}
+
+main>.right>.container8>.hidden>.box2{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+}
+
+main>.right>.container8>.hidden>.box2 img{
+    position: relative;
+    top: 10px;
+}
+
+main>.right>.container8>.hidden>.box3{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+main>.right>.container8>.hidden>.box3>div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+main>.right>.container9{
+    margin-left: 10px;
+    margin-top: 35px;
+    position: relative;
+}
+
+main>.right>.container9 button{
+    position: absolute;
+    cursor: pointer;
+    top: 8px;
+    right: 10px;
+    height: 20px;
+    width: 20px;
+    border-radius: 10px;
+    border: 1px solid rgb(226, 226, 226);
+}
+
+main>.right>.container9 h5{
+    font-size: x-large;
+    font-weight: bolder;
+}
+
+main>.right>.container9>.hidden>div{
+    display: flex;
+    margin-top: 10px;
+    gap: 5px;
+    align-items: center;
+    margin-left: 10px;
+}
+
+main>.right>.container9>.hidden>div img{
+    position: relative;
+    top: 5px;
+}
+
+main>.right>.container8>.hidden.yes{
+    display: none;
+}
+
+
+main>.right>.container9>.hidden.yes{
+    display: none;
+}
+
+.section2 {
+    width: 80%;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.section2 > a {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+
+    text-decoration: none;
+    color: black;
+
     border-radius: 8px;
 }
 
-main > .first > .box > a.active {
-    border-color: #2874f0;
-    background-color: #f0f5ff;
+.section2 > a img {
+    width: calc(100% - 20px);
+    max-width: 100%;
+    height: 260px;
+
+    object-fit: contain;
 }
 
-/* CAROUSEL DOT INDICATORS */
-.second > .dots {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-    padding: 10px;
+.section2>a>#id1{
+    display: block;
+    position: relative;
+    margin-top: 25px;
+    left: 10px;
 }
 
-.second > .dots > .dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 10px;
-    background-color: #c7c7c7;
-    transition: width 0.3s ease, background-color 0.3s ease;
+.section2>a>#id2{
+    display: block;
+    position: relative;
+    margin-top: 5px;
+    left: 10px;
 }
 
-.second > .dots > .dot.active {
-    width: 18px;
-    background-color: #212121;
+.section2>a>#id3{
+    display: block;
+    position: relative;
+    margin-top: 5px;
+    left: 10px;
+    color: rgb(23, 97, 207);
 }
 
+.section2>a>#id4{
+    display: block;
+    position: relative;
+    margin-top: 5px;
+    left: 10px;
+}
 
-@media screen and (max-width: 1024px) {
-
-    nav {
-        width: 95%;
-    }
-
-    main {
-        width: 95%;
-    }
-
-    /* First - Categories */
-    main > .first {
-        overflow-x: auto;
-        justify-content: flex-start;
-        gap: 20px;
-    }
-
-    main > .first > .box {
-        flex: 0 0 80px;
-    }
-
-    /* Second - Carousel */
-    .second {
-        width: 100%;
-    }
-
-    /* Third */
-    .third {
-        width: 100%;
-        gap: 10px;
-    }
-
-    /* Fourth */
-    .fourth {
-        width: 100%;
-    }
-
-    .fourth > .container {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 15px;
-    }
-
-    /* Fifth */
-    main > .fifth {
-        width: 100%;
-        height: auto;
-        margin: 15px 0;
-        padding: 15px;
-        gap: 15px;
-    }
-
-    main > .fifth > div {
-        width: 30%;
-        height: 400px;
-    }
-
-    /* Sixth */
-    main > .sixth {
-        height: auto;
-        grid-template-columns: repeat(3, 180px);
-        justify-content: center;
-        gap: 15px;
-    }
-
-    main > .sixth > div {
-        width: 180px;
-        height: 180px;
-        position: static;
-    }
-
-    /* Seventh */
-    main > .seventh {
-        width: 100%;
-    }
-
-    /* Eighth */
-    main > .eighth {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 15px;
-    }
-
-    main > .eighth > .box {
-        width: 100%;
-        margin: 0;
-    }
+.section2>a>#id2>span{
+    text-decoration: line-through;
 }
 
 
+document.getElementById("show8").addEventListener("click",()=>{
+        document.getElementById("h8").classList.toggle("yes");
+})
 
-@media screen and (max-width: 768px) {
-
-    nav {
-        width: 100%;
-        padding: 12px;
-    }
-
-    main {
-        width: 100%;
-        padding: 0 10px;
-    }
-
-    nav > .upper > .left {
-        gap: 10px;
-    }
-
-    nav > .lower {
-        gap: 10px;
-    }
-
-    nav > .lower > input {
-        min-width: 100px;
-    }
-
-    /* Categories */
-    main > .first {
-        overflow-x: auto;
-        justify-content: flex-start;
-    }
-
-    main > .first > .box {
-        flex: 0 0 75px;
-    }
-
-    /* Carousel */
-    .second {
-        width: 100%;
-    }
-
-    /* Third */
-    .third {
-        width: 100%;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .third > div {
-        width: 100%;
-    }
-
-    /* Fourth */
-    .fourth {
-        width: 100%;
-    }
-
-    .fourth > .container {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    /* Fifth */
-    main > .fifth {
-        width: 100%;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        height: auto;
-        margin: 15px 0;
-    }
-
-    main > .fifth > div {
-        width: 100%;
-        height: 300px;
-    }
-
-    /* Sixth */
-    main > .sixth {
-        height: auto;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        justify-content: center;
-    }
-
-    main > .sixth > div {
-        width: 100%;
-        height: 180px;
-        position: static;
-    }
-
-    /* Seventh */
-    main > .seventh {
-        width: 100%;
-        overflow-x: auto;
-    }
-
-    /* Eighth */
-    main > .eighth {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-    }
-
-    main > .eighth > .box {
-        width: 100%;
-        height: 280px;
-        margin: 0;
-    }
-}
-
-
-
-@media screen and (max-width: 480px) {
-
-    body {
-        width: 100%;
-        overflow-x: hidden;
-    }
-
-    nav {
-        width: 100%;
-        height: auto;
-        padding: 10px;
-        gap: 12px;
-    }
-
-    nav > .upper {
-        flex-wrap: wrap;
-        margin: 0;
-        gap: 8px;
-    }
-
-    nav > .upper > .left {
-        gap: 8px;
-    }
-
-    nav > .upper > .left > div > a > img {
-        width: 65px;
-        height: 30px;
-    }
-
-    nav > .upper > .right > a {
-        font-size: 11px;
-    }
-
-    nav > .lower {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-    }
-
-    nav > .lower > input {
-        flex: 1 1 100%;
-        width: 100%;
-    }
-
-    nav > .lower > .button {
-        padding: 8px;
-    }
-
-    main {
-        width: 100%;
-        padding: 0 8px;
-    }
-
-    /* Categories */
-    main > .first {
-        width: 100%;
-        overflow-x: auto;
-        justify-content: flex-start;
-        gap: 12px;
-        padding: 10px;
-    }
-
-    main > .first > .box {
-        flex: 0 0 65px;
-    }
-
-    main > .first > .box > a > .img {
-        width: 45px;
-        height: 45px;
-    }
-
-    /* Carousel */
-    .second {
-        width: 100%;
-        margin: 10px auto;
-    }
-
-    .second > .container > .box {
-        width: min(300px, calc(100vw - 24px));
-        flex: 0 0 min(300px, calc(100vw - 24px));
-    }
-
-    .second > .container > .box > img {
-        width: 100%;
-        height: 200px;
-    }
-
-    /* Third */
-    .third {
-        width: 100%;
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 12px;
-        margin: 10px 0;
-    }
-
-    .third > div {
-        width: 100%;
-    }
-
-    /* Fourth */
-    .fourth {
-        width: 100%;
-        padding: 10px;
-    }
-
-    .fourth > .container {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-    }
-
-    .fourth > .container > div {
-        width: 100%;
-    }
-
-    .fourth > .container > div > .img {
-        height: 140px;
-    }
-
-    /* Fifth */
-    main > .fifth {
-        width: 100%;
-        height: auto;
-        margin: 12px 0;
-        padding: 10px;
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
-    main > .fifth > div {
-        width: 100%;
-        height: 300px;
-    }
-
-    main > .fifth > div > img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-
-    /* Sixth */
-    main > .sixth {
-        width: 100%;
-        height: auto;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-    }
-
-    main > .sixth > div {
-        width: 100%;
-        height: 150px;
-        position: static;
-    }
-
-    /* Seventh */
-    main > .seventh {
-        width: 100%;
-        overflow-x: auto;
-    }
-
-    main > .seventh > .container {
-        gap: 12px;
-    }
-
-    /* Eighth */
-    main > .eighth {
-        width: 100%;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 8px;
-        margin-top: 12px;
-    }
-
-    main > .eighth > .box {
-        width: 100%;
-        height: 270px;
-        margin: 0;
-        padding: 7px;
-    }
-
-    main > .eighth > .box > .img {
-        height: 130px;
-    }
-
-    main > .eighth > .box > .img > img {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-    }
-
-    main > .eighth > .box > .content {
-        margin-top: 8px;
-        padding: 3px;
-    }
-
-    main > .eighth > .box > .content > .title > p {
-        font-size: 11px;
-    }
-
-    main > .eighth > .box > .content > .value > p {
-        font-size: 11px;
-    }
-
-    /* Dropdowns */
-    .dropdown-content {
-        width: 280px;
-        max-width: 90vw;
-    }
-
-}
+document.getElementById("show9").addEventListener("click",()=>{
+    document.getElementById("h9").classList.toggle("yes")
+})
