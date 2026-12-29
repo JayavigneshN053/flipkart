@@ -1059,6 +1059,1021 @@ main>.right>.container9>.hidden.yes{
 }
 
 
+
+@media screen and (min-width: 1025px) and (max-width: 1899px) {
+
+    section {
+        width: 95%;
+        margin: 30px auto;
+        box-sizing: border-box;
+    }
+
+    main {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 2%;
+        box-sizing: border-box;
+    }
+
+
+    main > .left {
+        width: 49%;
+        min-width: 0;
+        margin-left: 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    main > .left > a {
+        width: 100%;
+        min-width: 0;
+        height: 445px;
+        box-sizing: border-box;
+    }
+
+    main > .left > a > img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+
+
+    main > .right {
+        width: 49%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    main > .right > * {
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    main > .right > .container1 {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    main > .right > .container2,
+    main > .right > .container3,
+    main > .right > .container4,
+    main > .right > .container5,
+    main > .right > .container6,
+    main > .right > .container7,
+    main > .right > .container8,
+    main > .right > .container9 {
+        max-width: 100%;
+        margin-left: 0;
+        box-sizing: border-box;
+    }
+
+    main > .right > .container2,
+    main > .right > .container3,
+    main > .right > .container7 {
+        flex-wrap: wrap;
+    }
+
+
+    .section2 {
+        width: 95%;
+        margin: 30px auto;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    .section2 > a {
+        min-width: 0;
+    }
+
+    .section2 > a img {
+        width: 100%;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+}
+
+@media screen and (max-width: 1024px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+
+    nav {
+        width: 100%;
+        height: auto;
+        min-height: 60px;
+        padding: 8px 10px;
+        gap: 8px;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    nav > .flipbox img {
+        width: 70px;
+        height: 35px;
+    }
+
+    nav > input {
+        order: 5;
+        width: 100%;
+        flex: 1 0 100%;
+        height: 38px;
+        font-size: 12px;
+    }
+
+    nav > .dropdown {
+        font-size: 12px;
+        margin-top: 0;
+    }
+
+    nav > .dropdown:nth-of-type(2) {
+        display: none;
+    }
+
+    nav > .cart {
+        font-size: 12px;
+        margin-top: 0;
+    }
+
+
+    section:not(.section2) {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    main {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+
+    main > .left {
+        width: 100%;
+        margin: 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    main > .left > a {
+        width: 100%;
+        height: 220px;
+        min-width: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    main > .left > a > img {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+
+
+    main > .right {
+        width: 100%;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    main > .right > * {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin-left: 0;
+        margin-right: 0;
+        box-sizing: border-box;
+    }
+
+
+    main > .right > .container1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+
+
+    main > .right > .container2 {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    main > .right > .container2 > .box {
+        width: 65px;
+        height: 75px;
+    }
+
+    main > .right > .container2 > .box img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        position: static;
+    }
+
+
+    main > .right > .container3 {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    main > .right > .container3 a {
+        width: 30%;
+        min-width: 75px;
+        max-width: 150px;
+        height: 70px;
+    }
+
+    main > .right h5,
+    main > .right p,
+    main > .right > .tag,
+    main > .right > .price {
+        margin-left: 0;
+    }
+
+
+    main > .right > .container5 {
+        padding: 8px;
+    }
+
+    main > .right > .container5 > .top {
+        gap: 5px;
+    }
+
+    main > .right > .container5 > .top > div {
+        min-width: 0;
+    }
+
+    main > .right > .container5 > .top h4 {
+        font-size: 14px;
+    }
+
+    main > .right > .container5 > .top p {
+        font-size: 11px;
+        margin-left: 0;
+        right: 0;
+    }
+
+    main > .right > .container5 > .middle p {
+        margin-left: 5px;
+        font-size: 13px;
+    }
+
+    main > .right > .container5 > .lower > .down {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    main > .right > .container5 > .lower > .down > div {
+        width: 48%;
+        min-width: 0;
+        padding: 5px;
+    }
+
+    main > .right > .container5 > .lower > .down h5 {
+        font-size: 12px;
+    }
+
+
+    main > .right > .container6 > #id1,
+    main > .right > .container6 > #id2,
+    main > .right > .container6 > #id3 {
+        width: 100%;
+        margin-left: 0;
+        padding: 8px;
+    }
+
+    main > .right > .container6 h5 {
+        font-size: 18px;
+    }
+
+    main > .right > .container6 > #id1 a,
+    main > .right > .container6 > #id2 a,
+    main > .right > .container6 > #id3 p {
+        font-size: 13px;
+    }
+
+
+    main > .right > .container7 {
+        width: 100%;
+        margin-left: 0;
+        padding: 10px 5px;
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    main > .right > .container7 > .cart {
+        width: 40px;
+        margin-left: 0;
+    }
+
+    main > .right > .container7 > .emi,
+    main > .right > .container7 > .now {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        margin-left: 0;
+        font-size: 12px;
+    }
+
+
+    main > .right > .container8,
+    main > .right > .container9 {
+        margin-left: 0;
+    }
+
+    main > .right > .container8 h5,
+    main > .right > .container9 h5 {
+        font-size: 18px;
+    }
+
+    main > .right > .container8 > .hidden > .box3 {
+        gap: 5px;
+    }
+
+    main > .right > .container8 > .hidden > .box3 img,
+    main > .right > .container9 > .hidden img {
+        max-width: 45px;
+        object-fit: contain;
+    }
+
+    main > .right > .container8 > .hidden p,
+    main > .right > .container9 > .hidden p {
+        font-size: 11px;
+    }
+
+
+    .section2 {
+        width: 95%;
+        margin: 20px auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .section2 > a {
+        min-width: 0;
+    }
+
+    .section2 > a img {
+        width: 100%;
+        height: 160px;
+        object-fit: contain;
+    }
+
+    .section2 > a > #id1,
+    .section2 > a > #id2,
+    .section2 > a > #id3 {
+        left: 5px;
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    *{
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    section:not(.section2) {
+        width: 100%;
+        max-width: 100%;
+        margin: 10px 0;
+        padding: 0;
+    }
+
+
+    nav {
+        width: 100%;
+        height: auto;
+        min-height: 55px;
+        padding: 8px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+    }
+
+    nav > .flipbox img {
+        width: 65px;
+        height: 32px;
+    }
+
+    nav > input {
+        order: 5;
+        width: 100%;
+        flex: 1 0 100%;
+        min-width: 0;
+        height: 38px;
+    }
+
+    nav > .dropdown {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    nav > .dropdown:nth-of-type(2) {
+        display: none;
+    }
+
+    nav > .cart {
+        margin: 0;
+        font-size: 12px;
+    }
+
+
+    main {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+
+    main > .left {
+        width: 100%;
+        margin: 0;
+        padding: 5px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    main > .left > a {
+        width: 100%;
+        min-width: 0;
+        height: 190px;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    main > .left > a > img {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+
+
+    main > .right {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 0 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    main > .right > * {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+
+    main > .right > .container1 {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+
+    main > .right > .container2 {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    main > .right > .container2 > .box {
+        width: 60px;
+        height: 70px;
+        flex-shrink: 0;
+    }
+
+    main > .right > .container2 > .box img {
+        position: static;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+
+
+    main > .right > .container3 {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    main > .right > .container3 a {
+        width: calc((100% - 16px) / 3);
+        min-width: 0;
+        height: 65px;
+        margin: 0;
+        flex-shrink: 1;
+    }
+
+    main > .right > .container3 > a #ft,
+    main > .right > .container3 > a #lt {
+        right: 0;
+    }
+
+
+    main > .right > .container1 h5,
+    main > .right > h5 {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    main > .right > .price {
+        margin: 10px 0;
+        font-size: 25px;
+    }
+
+
+    main > .right > .container4 {
+        width: 100%;
+        height: auto;
+        min-height: 55px;
+        margin: 0;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        box-sizing: border-box;
+    }
+
+    main > .right > .container4 img {
+        position: static;
+        width: 30px;
+        height: 30px;
+        flex-shrink: 0;
+    }
+
+    main > .right > .container4 p {
+        position: static;
+        margin: 0;
+        font-size: 13px;
+    }
+
+
+    main > .right > .container5 {
+        width: 100%;
+        height: auto;
+        margin: -12px 0 0;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+
+    main > .right > .container5 > .top {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 10px;
+        align-items: start;
+        box-sizing: border-box;
+    }
+
+    main > .right > .container5 > .top > .left,
+    main > .right > .container5 > .top > .right {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    main > .right > .container5 > .top > .left h4,
+    main > .right > .container5 > .top > .right h4 {
+        margin: 5px 0 10px;
+        font-size: 17px;
+        font-weight: 800;
+        overflow-wrap: anywhere;
+    }
+
+    main > .right > .container5 > .top > .left p,
+    main > .right > .container5 > .top > .right p {
+        position: static;
+        right: auto;
+        left: auto;
+        width: 100%;
+        margin: 5px 0;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+
+    main > .right > .container5 > .middle {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        box-sizing: border-box;
+    }
+
+    main > .right > .container5 > .middle > .first,
+    main > .right > .container5 > .middle > .second,
+    main > .right > .container5 > .middle > .third {
+        display: block;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+
+    main > .right > .container5 > .lower {
+        width: 100%;
+        margin: 0;
+        padding: 10px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    main > .right > .container5 > .lower > .up {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+    }
+
+    main > .right > .container5 > .lower > .up p {
+        margin: 0;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    main > .right > .container5 > .lower > .up a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    main > .right > .container5 > .lower > .down {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        justify-content: stretch;
+    }
+
+    main > .right > .container5 > .lower > .down > .left,
+    main > .right > .container5 > .lower > .down > .right {
+        width: 100%;
+        min-width: 0;
+        min-height: 110px;
+        margin: 0;
+        padding: 8px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-start;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    main > .right > .container5 > .lower > .down > .left h5,
+    main > .right > .container5 > .lower > .down > .right h5 {
+        width: 100%;
+        margin: 5px 0;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    main > .right > .container5 > .lower > .down > .left h5 span a,
+    main > .right > .container5 > .lower > .down > .right h5 span a {
+        position: static;
+        margin-left: 5px;
+        font-size: 11px;
+    }
+
+    main > .right > .container5 > .lower > .down > .left p,
+    main > .right > .container5 > .lower > .down > .right p {
+        margin: 5px 0;
+        font-size: 12px;
+    }
+
+
+    main > .right > .container6 {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    main > .right > .container6 h5 {
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    main > .right > .container6 > #id1,
+    main > .right > .container6 > #id2,
+    main > .right > .container6 > #id3 {
+        width: 100%;
+        height: auto;
+        margin: 5px 0;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+
+    main > .right > .container6 > #id1 a,
+    main > .right > .container6 > #id2 a,
+    main > .right > .container6 > #id3 p {
+        font-size: 12px;
+    }
+
+    main > .right > .container6 > #id3 p {
+        margin: 5px 0;
+    }
+
+    main > .right > .container6 > #id3 > p a {
+        margin-left: 5px;
+        font-size: 12px;
+    }
+
+
+    main > .right > .container7 {
+        position: sticky;
+        bottom: 0;
+        z-index: 12;
+        width: 100%;
+        margin: 10px 0;
+        padding: 8px 0;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: nowrap;
+        background-color: white;
+    }
+
+    main > .right > .container7 > .cart {
+        width: 35px;
+        min-width: 35px;
+        height: 40px;
+        margin: 0;
+        flex-shrink: 0;
+    }
+
+    main > .right > .container7 > .emi,
+    main > .right > .container7 > .now {
+        width: auto;
+        min-width: 0;
+        height: 40px;
+        margin: 0;
+        padding: 3px;
+        flex: 1;
+        font-size: 11px;
+    }
+
+    main > .right > .container8 {
+        position: relative;
+        width: 100%;
+        margin: 15px 0 0;
+        padding: 0;
+    }
+
+    main > .right > .container8 h5 {
+        margin: 0 35px 15px 0;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    main > .right > .container8 button {
+        position: absolute;
+        top: 0;
+        right: 5px;
+        width: 22px;
+        height: 22px;
+    }
+
+    main > .right > .container8 > .hidden > .box2 {
+        width: 100%;
+        margin: 10px 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    main > .right > .container8 > .hidden > .box2 img {
+        position: static;
+        max-width: 45px;
+        object-fit: contain;
+    }
+
+    main > .right > .container8 > .hidden > .box3 {
+        width: 100%;
+        margin: 15px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+    }
+
+    main > .right > .container8 > .hidden > .box3 > div {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    main > .right > .container8 > .hidden p {
+        font-size: 11px;
+    }
+
+
+    main > .right > .container9 {
+        position: relative;
+        width: 100%;
+        margin: 20px 0 0;
+        padding: 0;
+    }
+
+    main > .right > .container9 h5 {
+        margin: 0 35px 15px 0;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    main > .right > .container9 button {
+        position: absolute;
+        top: 0;
+        right: 5px;
+        width: 22px;
+        height: 22px;
+    }
+
+    main > .right > .container9 > .hidden > div {
+        width: 100%;
+        margin: 8px 0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    main > .right > .container9 > .hidden > div img {
+        position: static;
+        max-width: 40px;
+        object-fit: contain;
+    }
+
+    main > .right > .container9 > .hidden p {
+        font-size: 12px;
+    }
+
+
+    main > .right > .container8 > .hidden.yes,
+    main > .right > .container9 > .hidden.yes {
+        display: none;
+    }
+
+
+    .section2 {
+        width: 100%;
+        margin: 20px 0;
+        padding: 8px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .section2 > a {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .section2 > a img {
+        width: 100%;
+        height: 130px;
+        object-fit: contain;
+    }
+
+    .section2 > a > #id1,
+    .section2 > a > #id2,
+    .section2 > a > #id3,
+    .section2 > a > #id4 {
+        left: 5px;
+        font-size: 11px;
+    }
+
+}
+
+@media screen and (min-width: 1900px) {
+
+    section {
+        width: 75%;
+        margin: auto;
+    }
+
+    main {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    main > .left {
+        width: 45%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    main > .left > a {
+        width: 100%;
+    }
+
+    main > .right {
+        width: 50%;
+    }
+
+    .section2 {
+        width: 85%;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        margin: auto;
+    }
+
+}
+
+
 document.getElementById("show8").addEventListener("click",()=>{
         document.getElementById("h8").classList.toggle("yes");
 })
