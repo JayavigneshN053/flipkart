@@ -1802,3 +1802,123 @@ main>.right>.container9>.hidden.yes{
 
     
 }
+
+nav > .upper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 40px;
+    gap: 15px;
+}
+
+nav > .upper > .left {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-shrink: 0;
+}
+
+nav > .upper > .left > div {
+    flex-shrink: 0;
+}
+
+nav > .upper > .left > div > a {
+    display: flex;
+    align-items: center;
+}
+
+nav > .upper > .left > div > a > img {
+    display: block;
+    width: 112px;
+    height: 36px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+nav > .upper > .right {
+    flex-shrink: 0;
+    border: 1px solid #d9e2f2;
+    border-radius: 3px;
+    padding: 8px 12px;
+    background: #fafcff;
+}
+
+nav > .upper > .right > a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #333;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+nav > .upper > .right > a > span {
+    color: var(--blue);
+    font-size: 13px;
+}
+
+
+/* TABLET */
+@media (max-width: 768px) {
+    nav > .upper > .left {
+        gap: 14px;
+    }
+
+    nav > .upper > .left > div > a > img {
+        width: 100px;
+        height: 34px;
+    }
+
+    nav > .upper > .right {
+        padding: 7px 9px;
+    }
+
+    nav > .upper > .right > a,
+    nav > .upper > .right > a > span {
+        font-size: 12px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    nav > .upper {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav > .upper > .left {
+        gap: 12px;
+    }
+
+    nav > .upper > .left > div > a > img {
+        width: 90px;
+        height: 32px;
+    }
+
+    nav > .upper > .right {
+        padding: 6px 8px;
+    }
+
+    nav > .upper > .right > a,
+    nav > .upper > .right > a > span {
+        font-size: 11px;
+    }
+}
+
+/* VERY SMALL MOBILE */
+@media (max-width: 380px) {
+    nav > .upper {
+        align-items: flex-start;
+    }
+
+    nav > .upper > .left > div > a > img {
+        width: 85px;
+        height: 30px;
+    }
+
+    nav > .upper > .right > a,
+    nav > .upper > .right > a > span {
+        font-size: 10px;
+    }
+}
+
