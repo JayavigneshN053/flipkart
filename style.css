@@ -1922,3 +1922,135 @@ nav > .upper > .right > a > span {
     }
 }
 
+
+/* =====================================
+   UPPER NAVBAR
+===================================== */
+
+nav > .upper {
+    width: 100%;
+    min-height: 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+}
+
+/* LEFT SIDE */
+
+nav > .upper > .left {
+    display: flex;
+    align-items: center;
+
+    gap: 24px;
+
+    flex-shrink: 0;
+}
+
+nav > .upper > .left > div {
+    flex-shrink: 0;
+}
+
+nav > .upper > .left > div > a {
+    display: flex;
+    align-items: center;
+}
+
+nav > .upper > .left > div > a > img {
+    display: block;
+
+    width: 112px;
+    height: 36px;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+}
+
+/* RIGHT SIDE */
+
+nav > .upper > .right {
+    flex-shrink: 0;
+
+    border: 1px solid #d9e2f2;
+    border-radius: 3px;
+
+    padding: 8px 12px;
+
+    background: #fafcff;
+}
+
+nav > .upper > .right > a {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    color: #333;
+    font-size: 13px;
+
+    white-space: nowrap;
+}
+
+nav > .upper > .right > a > span {
+    color: var(--blue);
+    font-size: 13px;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 768px) {
+
+    nav > .upper {
+        gap: 10px;
+    }
+
+    nav > .upper > .left {
+        gap: 14px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    nav > .upper {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    nav > .upper > .left {
+        gap: 10px;
+    }
+
+}
+
+
+/* =====================================
+   VERY SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    nav > .upper {
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    nav > .upper > .left {
+        gap: 8px;
+    }
+
+}
+
+
